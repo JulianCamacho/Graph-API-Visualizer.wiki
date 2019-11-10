@@ -7,10 +7,11 @@
 
 ## Proyecto III - Graph API & Visualizer    
 \
-Profesor: Isaac Ramírez Herrera    
-Estudiantes:   
+**Profesor:**    
+Isaac Ramírez Herrera       
+**Estudiantes:**   
 Brayan Alfaro González  
 José Julián Camacho Hernández    
-Juan Solís Argüello
+Juan Solís Argüello   
 \
 Noviembre, 2019
