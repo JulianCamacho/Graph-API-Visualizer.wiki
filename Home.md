@@ -12,6 +12,6 @@ Isaac Ramírez Herrera
 **Estudiantes:**   
 Brayan Alfaro González  
 José Julián Camacho Hernández    
-Juan Solís Argüello   
+Juan Antonio Solís Argüello   
 \
 Noviembre, 2019
